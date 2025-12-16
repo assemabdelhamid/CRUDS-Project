@@ -36,7 +36,7 @@ This project is focused on strengthening **JavaScript fundamentals**, DOM manipu
 * Browser Local Storage
 
 ---
-
+```
 ## Project Structure
 
 cruds-project/
@@ -47,6 +47,7 @@ cruds-project/
 ├── cruds.js
 │
 └── index.html
+```
 
 ---
 
