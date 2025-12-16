@@ -1,0 +1,256 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: #222;
+    color: white;
+    font-family: system-ui;
+}
+.crud{
+    width: 80%;
+    margin: 0px auto;
+}
+.head{
+    text-align: center;
+    margin: 10px 0px;
+}
+#title{
+    width: 100%;
+    background-color: #111;
+    padding: 10px;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    font-size: 15px;
+    margin: 10px 0px;
+    color: white;
+}
+.price input{
+     width: 20%;
+    background-color: #111;
+    padding: 10px;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    font-size: 15px;
+    color: white;
+}
+.price button{
+    margin-left: 10px;
+    background-color: red;
+    width: fit-content;
+    color: white;
+    padding: 0px 15px;
+    height: 40px;
+    border: none;
+    border-radius: 6px;
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+    font-size: 15px;
+    letter-spacing: 1.1px;
+}
+.price button::before{
+    content: "Total: ";
+}
+#count{
+    width: 100%;
+    background-color: #111;
+    padding: 10px;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    font-size: 15px;
+    margin: 10px 0px 0px;
+    color: white;
+}
+#category{
+    width: 100%;
+    background-color: #111;
+    padding: 10px;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    font-size: 15px;
+    color: white;
+    margin-top: 10px;
+}
+input:focus{
+    background-color: black !important;
+    transform: scale(1.1);
+    -webkit-transform: scale(1.1);
+    -moz-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    -o-transform: scale(1.1);
+    outline: none;
+}
+#submit{
+    width: 100%;
+    background-color: #9502af;
+    padding: 10px;
+    height: 45px;
+    border: none;
+    border-radius: 50px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+    font-size: 17px;
+    cursor: pointer;
+    margin: 12px 0px;
+    color: white;
+    transition: 0.3s;
+    -webkit-transition: 0.3s;
+    -moz-transition: 0.3s;
+    -ms-transition: 0.3s;
+    -o-transition: 0.3s;
+}
+#submit:hover{
+    background-color: #8201d8;
+    letter-spacing: 1.3px;
+}
+.output .searchparent #search{
+     width: 100%;
+    background-color: #111;
+    padding: 10px;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    font-size: 15px;
+    color: white;
+}
+.output .searchparent .searchbtn{
+    display: flex;
+    justify-content: space-between;
+}
+.output .searchparent #searchtitle{
+    width: 45%;
+    background-color: #9502af;
+    padding: 10px;
+    height: 45px;
+    border: none;
+    border-radius: 50px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+    font-size: 17px;
+    cursor: pointer;
+    margin: 12px 0px;
+    color: white;
+    transition: 0.3s;
+    -webkit-transition: 0.3s;
+    -moz-transition: 0.3s;
+    -ms-transition: 0.3s;
+    -o-transition: 0.3s;
+}
+.output .searchparent #searchtitle:hover ,
+.output .searchparent #searchcategory:hover{
+    background-color: #8201d8;
+    letter-spacing: 1px;
+}
+.output .searchparent #searchcategory{
+    width: 45%;
+    background-color: #9502af;
+    padding: 10px;
+    height: 45px;
+    border: none;
+    border-radius: 50px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+    font-size: 17px;
+    cursor: pointer;
+    margin: 12px 0px;
+    color: white;
+    transition: 0.3s;
+    -webkit-transition: 0.3s;
+    -moz-transition: 0.3s;
+    -ms-transition: 0.3s;
+    -o-transition: 0.3s;
+}
+
+table{
+    width: 100%;
+    text-align: center;
+    margin: 10px 0px;
+}
+table th {
+    text-transform: uppercase;
+}
+th , td {
+    padding: 5px;
+}
+table button{
+    width: 80px;
+    background-color: #9502af;
+    padding:  3px 10px;
+    height: 25px;
+    border: none;
+    border-radius: 50px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+    font-size: 15px;
+    cursor: pointer;
+
+    color: white;
+    transition: 0.3s;
+    -webkit-transition: 0.3s;
+    -moz-transition: 0.3s;
+    -ms-transition: 0.3s;
+    -o-transition: 0.3s;
+}
+table button:hover{
+    background-color: #8400ff;
+    letter-spacing: 0.3px;
+}
+#deleteall button{
+    width: 100%;
+    background-color: #9502af;
+    padding: 10px;
+    height: 45px;
+    border: none;
+    border-radius: 50px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+    font-size: 17px;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+    -webkit-transition: 0.3s;
+    -moz-transition: 0.3s;
+    -ms-transition: 0.3s;
+    -o-transition: 0.3s;
+}
+#deleteall button:hover{
+    background-color: #8201d8;
+    letter-spacing: 1px;
+}

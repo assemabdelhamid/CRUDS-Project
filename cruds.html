@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cruds</title>
+    <link rel="stylesheet" href="css file/cruds.css">
+</head>
+<body>
+    <div class="crud">
+        <div class="head">
+            <h1>CRUDS</h1>
+            <p>PRODUCT MANAGEMENT SYSTEM</p>
+        </div>
+        <div class="input">
+            <input type="text" placeholder="title" id="title">
+            <div class="price">
+                <input onkeyup="setTotal()" type="number" placeholder="price" id="price">
+                <input onkeyup="setTotal()" type="number" placeholder="taxes" id="taxes">
+                <input onkeyup="setTotal()" type="number" placeholder="ads" id="ads">
+                <input onkeyup="setTotal()" type="number" placeholder="discount" id="discount">
+                <button id="btn"></button>
+            </div>
+            <input type="number" placeholder="count" id="count">
+            <input type="text" placeholder="category" id="category">
+            <button id="submit">Create</button>
+        </div>
+        <div class="output">
+            <div class="searchparent">
+                <input onkeyup="searchbykeyup(this.value)" type="text" placeholder="search" id="search">
+                <div class="searchbtn">
+                    <button onclick="byclick(this.id)" id="searchtitle">Search By Title</button>
+                    <button onclick="byclick(this.id)" id="searchcategory">Search By Category</button>
+                </div>
+            </div>
+            <div id="deleteall">
+                
+            </div>
+            <table>
+                <tr>
+                    <th>id</th>
+                    <th>title</th>
+                    <th>price</th>
+                    <th>taxes</th>
+                    <th>ads</th>
+                    <th>discount</th>
+                    <th>total</th>
+                    <th>category</th>
+                    <th>update</th>
+                    <th>delete</th>
+                </tr>
+                <tbody id="tbody">
+
+                    <!-- <tr>
+                        <td>1</td>
+                        <td>iphone</td>
+                        <td>2000</td>
+                        <td>100</td>
+                        <td>100</td>
+                        <td>100</td>
+                        <td>2100</td>
+                        <td>phone</td>
+                        <td><button id="update">update</button></td>
+                        <td><button id="delete">delete</button></td>
+                        
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>iphone</td>
+                        <td>2000</td>
+                        <td>100</td>
+                        <td>100</td>
+                        <td>100</td>
+                        <td>2100</td>
+                        <td>phone</td>
+                        <td><button id="update">update</button></td>
+                        <td><button id="delete">delete</button></td>
+                        
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>iphone</td>
+                        <td>2000</td>
+                        <td>100</td>
+                        <td>100</td>
+                        <td>100</td>
+                        <td>2100</td>
+                        <td>phone</td>
+                        <td><button id="update">update</button></td>
+                        <td><button id="delete">delete</button></td>
+                        
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>iphone</td>
+                        <td>2000</td>
+                        <td>100</td>
+                        <td>100</td>
+                        <td>100</td>
+                        <td>2100</td>
+                        <td>phone</td>
+                        <td><button id="update">update</button></td>
+                        <td><button id="delete">delete</button></td>
+                        
+                    </tr> -->
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <script src="cruds.js"></script>
+</body>
+</html>
